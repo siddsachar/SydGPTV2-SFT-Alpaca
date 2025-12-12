@@ -10,6 +10,7 @@ __pycache__/
 *.ipynb.json
 instruction-finetuning.html
 instruction-finetuning.txt
+instruction-finetuning-nooutput.*
 
 # Environments
 .env
