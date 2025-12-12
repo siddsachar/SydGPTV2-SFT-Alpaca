@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb.json
+instruction-finetuning.html
+instruction-finetuning.txt
+
+# Environments
+.env
+.venv/
+venv/
+ENV/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs & temp
+*.log
+logs/
+*.tmp
+*.temp
+
+# Data & outputs
+data/
+
+# Model checkpoints and weights
+*.pth
+*.pt
+pytorch_model.bin
+
+# Torch / CUDA caches
+wandb/
+lightning_logs/
+.cache/
+
+# Build / dist
+build/
+dist/
+
+# Node (if any UI assets)
+node_modules/
+
+# Coverage / testing
+.coverage
+htmlcov/
+
+# HF Spaces artifacts
+pipelines/
